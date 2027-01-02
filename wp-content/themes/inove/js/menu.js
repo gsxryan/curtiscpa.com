@@ -155,11 +155,6 @@ function loadMenus() {
 		}
 	}
 
-	var subscribe = document.getElementById('subscribe');
-	if (subscribe) {
-		new GhostlyMenu(subscribe, align);
-	}
-
 	var menubar = document.getElementById('menus');
 	if (menubar) {
 		var list = menubar.getElementsByTagName('ul');

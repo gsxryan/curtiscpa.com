@@ -10,7 +10,6 @@ small,
 .messagebox,
 .errorbox,
 #menus li a,
-.post .date,
 .post .under,
 .post .author,
 .post .editpost,
@@ -25,10 +24,7 @@ small,
 #cmtswitcher .addtrackback,
 #respond,
 #commentnavi,
-#submitbox #submit,
-#sidebar #feedrss,
-#sidebar #feedemail,
-#sidebar #followme{
+#submitbox #submit{
 	font-size:14px;
 }
 #caption{

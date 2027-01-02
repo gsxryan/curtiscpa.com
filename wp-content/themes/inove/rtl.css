@@ -51,20 +51,9 @@ blockquote, pre{
 	background-image:url(imgrtl/arrow.gif);
 	background-position:left;
 }
-#searchbox{
-	background: url(imgrtl/searchbox.gif) no-repeat;
-	float:left;
-	margin-right:0;
-	margin-left:10px !important;
-	margin-left:5px;
-}
-#searchbox .textfield{
-	float:right;
-}
 /* header END */
 
 /* main START */
-.post .date, 
 .post .author, 
 .post .editpost, 
 .post .readingblinds, 
@@ -101,12 +90,6 @@ blockquote, pre{
 }
 .post .author{
 	background-position:100% 0px;
-}
-.post .date{
-	background-position:100% -48px;
-	margin-right:0;
-	margin-left:15px;
-	float:right;
 }
 .post .author{
 	float:right;
@@ -171,47 +154,7 @@ blockquote, pre{
 	margin-top:5px;
 	/*font-size:95%;*/
 }
-#sidebar #feedrss, 
-#sidebar #feedemail, 
-#sidebar #followme{
-	padding:5px 31px 5px 5px;
-	float:right;
-}
-#sidebar #feedrss{
-	background: url(img/feeds.gif) no-repeat 100% 5px;
-	margin-right:5px;
-}
-#sidebar #feedemail{
-	background: url(img/feeds.gif) no-repeat 100% -45px;
-	margin-left:0;
-	margin-right:15px;
-}
-#sidebar #followme{
-	background: url(img/feeds.gif) no-repeat  100% -95px;
-	margin-left:0;
-	margin-right:15px;
-}
-#subscribe li{
-	float:right;
-	margin:0;
-	padding:0;
-}
 /* sidebar END */
-
-/* footer START */
-a#powered{
-	float:right;
-	margin:0 5px 0 10px;
-}
-a#gotop{
-	background-position:100% -304px;
-	float:left;
-	padding-left:0;
-	padding-right:16px;
-	margin:5px 0 0 15px !important;
-	margin:5px 0 0 8px;
-}
-/* footer END */
 
 /* comment START */
 #cmtswitcher a.tab, 
