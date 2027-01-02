@@ -257,37 +257,6 @@ textarea {
 	background-position:0 0;
 	cursor:default;
 }
-#searchbox {
-	background: url(img/searchbox.gif) no-repeat;
-	width:209px;
-	height:21px;
-	display:block;
-	float:right;
-	margin-top:4px;
-	margin-right:10px !important;
-	margin-right:5px;
-	padding:3px 2px;
-}
-#searchbox .textfield {
-	background:none;
-	border:0px;
-	width:185px;
-	float:left;
-	margin-right:2px;
-	padding-left:2px;
-}
-#searchbox .button {
-	background:none;
-	border:0px;
-	width:18px;
-	height:18px;
-	cursor:pointer;
-	float:left;
-	margin-top:1px;
-}
-#searchbox .searchtip {
-	color:#999;
-}
 /* navigation END */
 
 /* submenu START */
@@ -381,13 +350,6 @@ textarea {
 .post h2 .act a {
 	font-weight:normal;
 }
-.post .info {
-	margin:5px;
-}
-.post .info span.first {
-	margin-left:0;
-}
-.post .date, 
 .post .author, 
 .post .editpost, 
 .post .comments, 
@@ -427,11 +389,6 @@ textarea {
 }
 .post .categories {
 	background-position:0 -480px;
-}
-.post .date {
-	background-position:0 -48px;
-	margin-right:15px;
-	float:left;
 }
 .post .author {
 	background-position:0 0;
@@ -612,88 +569,6 @@ textarea {
 #eastsidebar .widget {
 	margin-bottom:15px;
 }
-#sidebar .widget_feeds {
-	padding:5px 15px 15px;
-}
-#sidebar #feedrss, 
-#sidebar #feedemail, 
-#sidebar #followme {
-	height:25px;
-	line-height:25px;
-	display:block;
-	padding:5px 5px 5px 36px;
-	float:left;
-	text-decoration:none;
-	font-size:11px;
-}
-#sidebar #feedrss {
-	background: url(img/feeds.gif) 5px 5px no-repeat;
-}
-#sidebar #feedemail {
-	background: url(img/feeds.gif) 5px -45px no-repeat;
-	margin-left:10px;
-}
-#sidebar #followme {
-	background: url(img/feeds.gif) 5px -95px no-repeat;
-	margin-left:10px;
-}
-#subscribe ul {
-	display:none;
-	position:absolute;
-	background:#F4F5F7;
-	border:1px solid #B7B7B7;
-	width:180px;
-	padding:5px;
-}
-#subscribe li {
-	background:transparent;
-	list-style:none;
-	float:left;
-	margin:0;
-	padding:0;
-	display:block;
-}
-#subscribe li a span {
-	background:url(img/readers.gif) no-repeat;
-	height:20px;
-	width:80px;
-	display:block;
-	text-indent:-999em;
-}
-#subscribe li#google_reader a span {
-	background-position:0 0;
-}
-#subscribe li#youdao_reader a span {
-	background-position:0 -20px;
-}
-#subscribe li#xianguo_reader a span {
-	background-position:0 -40px;
-}
-#subscribe li#zhuaxia_reader a span {
-	background-position:0 -60px;
-}
-#subscribe li#yahoo_reader a span {
-	background-position:0 -80px;
-}
-#subscribe li#newsgator_reader a span {
-	background-position:0 -100px;
-}
-#subscribe li#bloglines_reader a span {
-	background-position:0 -120px;
-}
-#subscribe li#inezha_reader a span {
-	background-position:0 -140px;
-}
-#subscribe li a {
-	display:block;
-	padding:5px;
-	text-decoration:none;
-	width:80px;
-	font-size:12px;
-}
-#subscribe li a:hover {
-	background:#EEDDCC;
-}
 #tag_cloud a {
 	line-height:130%;
 }
@@ -718,26 +593,6 @@ textarea {
 }
 #themeinfo {
 	margin-left:20px;
-}
-a#powered {
-	background:url(img/wp-logo.png) no-repeat;
-	display:block;
-	width:92px;
-	height:57px;
-	float:left;
-	margin:0 10px 0 5px;
-	text-indent:-999em;
-}
-a#gotop {
-	background:url(img/icons.gif) 0 -304px no-repeat;
-	float:right;
-	height:16px;
-	line-height:18px;
-	display:block;
-	padding-left:16px;
-	margin:5px 15px 0 0 !important;
-	margin:5px 8px 0 0;
-	text-decoration:none;
 }
 /* footer END */
 
